@@ -111,7 +111,7 @@ export default function KowloonDemo() {
             transition={{ duration: 0.6, delay: 0.3 }}
             className="text-3xl md:text-5xl font-bold tracking-[-0.02em] mt-3"
           >
-            Wong's <span className="italic font-serif font-normal">general goods.</span>
+            Wong&apos;s <span className="italic font-serif font-normal">general goods.</span>
           </motion.h2>
         </div>
         <motion.div
@@ -267,10 +267,10 @@ export default function KowloonDemo() {
               ★ A note from the shop
             </p>
             <p className="font-serif italic text-2xl md:text-4xl leading-[1.45] tracking-[-0.005em]">
-              "My father opened this shop in 1985. We only ever sold things
+              &quot;My father opened this shop in 1985. We only ever sold things
               that someone in our family used at home. We still do. If you
               find a thermos you like, it is because my mother liked one just
-              like it."
+              like it.&quot;
             </p>
             <p className="text-sm uppercase tracking-[0.3em] mt-6 opacity-70">
               — Wong Ka-Ming, second generation · 王家明
@@ -345,7 +345,7 @@ export default function KowloonDemo() {
           >
             王氏百貨
           </p>
-          <p className="text-base font-bold">Wong's</p>
+          <p className="text-base font-bold">Wong&apos;s</p>
           <p className="opacity-70 text-xs mt-2">est. 1985, Kowloon · ★★★</p>
         </div>
         <div className="col-span-6 md:col-span-6 text-center text-xs uppercase tracking-[0.3em] opacity-70 self-center">

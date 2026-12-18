@@ -131,9 +131,9 @@ export default function MarrakechDemo() {
           transition={{ duration: 1.2 }}
           className="font-serif italic text-3xl md:text-5xl leading-[1.35] tracking-[-0.01em]"
         >
-          "La maison est petite, mais elle est calme,
+          &quot;La maison est petite, mais elle est calme,
           <br />
-          et l'eau est froide."
+          et l&apos;eau est froide.&quot;
         </motion.p>
         <p className="text-base font-serif italic mt-6 text-[#1f1410]/70">
           The house is small, but it is calm — and the water is cold.
@@ -238,17 +238,17 @@ export default function MarrakechDemo() {
               L
             </span>
             a maison appartient à la famille Aïn depuis 1820. Mon
-            arrière-grand-père l'a construite pour ses quatre filles ; chaque
-            chambre porte encore le nom d'une d'elles, dans nos archives.
+            arrière-grand-père l&apos;a construite pour ses quatre filles ; chaque
+            chambre porte encore le nom d&apos;une d&apos;elles, dans nos archives.
           </p>
           <p>
-            Nous l'avons restaurée doucement en 2018, en gardant tout ce
-            qu'il était possible de garder — le tadelakt, les portes, le
-            puits dans la cour, et l'olivier qui est plus vieux que le riad.
+            Nous l&apos;avons restaurée doucement en 2018, en gardant tout ce
+            qu&apos;il était possible de garder — le tadelakt, les portes, le
+            puits dans la cour, et l&apos;olivier qui est plus vieux que le riad.
           </p>
           <p className="font-serif italic text-[#c25831]">
             Le matin, le café est servi sur le toit avec des dattes de
-            Zagora et du pain d'orge du voisin Hassan. C'est mon plat
+            Zagora et du pain d&apos;orge du voisin Hassan. C&apos;est mon plat
             préféré dans toute la médina.
           </p>
           <p className="text-sm uppercase tracking-[0.25em] not-italic opacity-80">
@@ -275,7 +275,7 @@ export default function MarrakechDemo() {
               <br />
               <span className="text-[#c25831]">minimum,</span>
               <br />
-              s'il vous plaît.
+              s&apos;il vous plaît.
             </h2>
             <p
               dir="rtl"

@@ -156,6 +156,6 @@ Concrete on every dimension. Three docs. Middle one has a nil body (the comment-
 
 ## What landed
 
-The PR is [#884](https://github.com/goccy/go-yaml/pull/884). Three lines of fix, twenty lines of test, no behavior change for any input that wasn't already broken. It's been sitting open for a few days; goccy's review queue is what it is.
+The fix was three lines plus twenty lines of test, with no behavior change for any input that wasn't already broken. I opened it as [#877](https://github.com/goccy/go-yaml/pull/877), accidentally opened the same fix again as #884, and closed the duplicate. #877 never got a review, and I eventually closed it too, so the bug ([#870](https://github.com/goccy/go-yaml/issues/870)) is still open upstream. If you hit it, the patch in #877 still applies.
 
 The lesson from this one isn't about YAML. It's that when you're reading a parser, the most productive question to ask any branch is: "what happens to the tokens after this branch returns?" If the answer is "they get processed by the caller's outer loop," fine. If the answer is "they don't, this is a leaf," check whether the caller knows that. If the answer is "I don't know," you've probably found a bug.

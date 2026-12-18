@@ -34,7 +34,7 @@ export default function BrutalistDemo() {
             <h2 className="text-4xl md:text-6xl font-black leading-none tracking-tight uppercase mb-5">
               Soft is over.
               <br />
-              <span className="bg-yellow-300 px-1">Hard</span> is what's next.
+              <span className="bg-yellow-300 px-1">Hard</span> is what&apos;s next.
             </h2>
             <p className="text-base leading-relaxed mb-3">
               A decade of rounded corners, milky gradients, and 3D pastel
@@ -44,7 +44,7 @@ export default function BrutalistDemo() {
             <p className="text-base leading-relaxed mb-3">
               The pendulum has swung. Designers are reaching for thick borders,
               flat black, and monospace bodies. It looks like the late 90s, but
-              the point isn't nostalgia. The point is{" "}
+              the point isn&apos;t nostalgia. The point is{" "}
               <span className="font-bold underline">information density</span>.
             </p>
             <p className="text-sm uppercase mt-6 font-bold">

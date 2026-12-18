@@ -59,10 +59,10 @@ export default function MinimalDemo() {
           </p>
 
           <p>
-            What I mean by "quiet" is not minimalism, exactly. Minimalism
-            implies subtraction, and a lot of what's coming back is not the
+            What I mean by &quot;quiet&quot; is not minimalism, exactly. Minimalism
+            implies subtraction, and a lot of what&apos;s coming back is not the
             absence of detail but the absence of{" "}
-            <span className="italic">urgency</span>. Pages that don't need to
+            <span className="italic">urgency</span>. Pages that don&apos;t need to
             shout. Pages that trust you to read them.
           </p>
 
@@ -80,16 +80,16 @@ export default function MinimalDemo() {
           </p>
 
           <blockquote className="border-l-2 border-zinc-900 pl-6 my-12 font-serif italic text-2xl leading-relaxed text-zinc-900">
-            "A page that respects the reader is louder than one that grabs
-            them."
+            &quot;A page that respects the reader is louder than one that grabs
+            them.&quot;
           </blockquote>
 
           <p>
-            The interesting question isn't whether to follow the trend. It's
+            The interesting question isn&apos;t whether to follow the trend. It&apos;s
             what to do with the freedom it grants. A quieter page can carry a
             longer argument. It can ask the visitor to slow down. The teams
             doing this well are also the ones writing better copy, because
-            they've stopped using motion to paper over weak ideas.
+            they&apos;ve stopped using motion to paper over weak ideas.
           </p>
 
           <h2 className="font-serif italic text-3xl mt-16 mb-4 tracking-tight">
@@ -108,13 +108,13 @@ export default function MinimalDemo() {
             </li>
             <li>
               <span className="font-medium">arcadia.studio</span> — the
-              calmest portfolio I've seen all year. Three case studies, each
+              calmest portfolio I&apos;ve seen all year. Three case studies, each
               told end to end, no carousel.
             </li>
           </ol>
 
           <p>
-            None of these sites would have been notable five years ago. They'd
+            None of these sites would have been notable five years ago. They&apos;d
             have read as undersold. What changed is the baseline. Once
             everything was loud, quiet became a signal.
           </p>

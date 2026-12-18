@@ -113,7 +113,7 @@ export default function MumbaiDemo() {
             transition={{ duration: 0.6, delay: 0.3 }}
             className="font-serif italic text-2xl md:text-4xl tracking-tight mt-3 text-[#6b1f3a]"
           >
-            On living slowly in a country that won't stop moving.
+            On living slowly in a country that won&apos;t stop moving.
           </motion.p>
           <motion.div
             initial={{ opacity: 0 }}
@@ -138,14 +138,14 @@ export default function MumbaiDemo() {
       <section className="px-6 md:px-12 py-20 border-y-2 border-[#2c2467] bg-[#2c2467] text-[#f7e0c4]">
         <div className="grid grid-cols-12 gap-6">
           <p className="col-span-12 md:col-span-3 text-[11px] uppercase tracking-[0.3em] opacity-80">
-            Editor's note
+            Editor&apos;s note
             <br />⸺ Devika Rao
           </p>
           <p className="col-span-12 md:col-span-8 font-serif italic text-2xl md:text-3xl leading-[1.45] tracking-[-0.005em]">
             <span className="not-italic font-sans float-left text-7xl font-bold leading-[0.78] mr-3 mt-1 text-[#ef9c2b]">
               T
             </span>
-            he monsoon doesn't end a year — it interrupts one. This issue
+            he monsoon doesn&apos;t end a year — it interrupts one. This issue
             asks what gets made in the interruption: a building, a script, a
             chair, an afternoon. The answers come from four cities, in five
             languages.

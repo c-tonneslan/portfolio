@@ -153,7 +153,7 @@ export default function MenuDemo() {
               Or, if you would prefer
             </p>
             <p className="font-serif italic text-3xl md:text-4xl leading-snug">
-              The chef's menu —
+              The chef&apos;s menu —
               <br />
               eight courses, two and a half hours.
             </p>
@@ -161,8 +161,8 @@ export default function MenuDemo() {
               kr 16 800 per guest · the whole table
             </p>
             <p className="text-xs text-[#5b1a1a]/70 mt-3 max-w-md mx-auto leading-relaxed">
-              Please tell us at booking. Wine pairings, kr 9 600. We're happy
-              to cook around what you don't eat — we'd just like to know in
+              Please tell us at booking. Wine pairings, kr 9 600. We&apos;re happy
+              to cook around what you don&apos;t eat — we&apos;d just like to know in
               advance.
             </p>
           </div>
@@ -172,7 +172,7 @@ export default function MenuDemo() {
         <footer className="px-6 md:px-10 max-w-3xl mx-auto pb-20 text-center text-xs leading-[1.9] text-[#5b1a1a]/85">
           <p className="uppercase tracking-[0.3em] mb-4">Saltey, the small kitchen</p>
           <p>Vesturgata 3a · 101 Reykjavík</p>
-          <p>Tuesday — Saturday, from six o'clock</p>
+          <p>Tuesday — Saturday, from six o&apos;clock</p>
           <p className="mt-4 font-serif italic">
             We do not take walk-ins on weekends, with apologies.
           </p>

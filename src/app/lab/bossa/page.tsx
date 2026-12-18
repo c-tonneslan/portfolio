@@ -219,8 +219,8 @@ export default function BossaDemo() {
         <div aria-hidden className="absolute bottom-10 left-20 w-40 h-40 rounded-full bg-[#3B5BA5] opacity-30 blur-2xl" />
         <div className="relative max-w-5xl mx-auto">
           <p className="font-serif italic text-3xl md:text-6xl leading-[1.1] tracking-tight">
-            "Forma segue clima. A floresta foi a primeira designer brasileira
-            e ainda é a melhor."
+            &quot;Forma segue clima. A floresta foi a primeira designer brasileira
+            e ainda é a melhor.&quot;
           </p>
           <div className="mt-10 flex items-center justify-between flex-wrap gap-4">
             <p className="text-sm uppercase tracking-[0.25em]">
@@ -229,7 +229,7 @@ export default function BossaDemo() {
             <p className="font-serif italic text-base opacity-70">
               translation: form follows climate.
               <br />
-              the forest was Brazil's first designer, and is still the best.
+              the forest was Brazil&apos;s first designer, and is still the best.
             </p>
           </div>
         </div>

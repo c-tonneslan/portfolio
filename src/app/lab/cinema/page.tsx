@@ -86,7 +86,7 @@ export default function CinemaDemo() {
           >
             <p className="md:col-span-2 text-lg md:text-xl text-white/85 leading-relaxed max-w-xl">
               Horizon is a design and motion studio. We help teams launch
-              products that don't blend in. No decks. No templates. Just the
+              products that don&apos;t blend in. No decks. No templates. Just the
               thing, made well.
             </p>
             <div className="flex gap-3">
@@ -136,7 +136,7 @@ export default function CinemaDemo() {
             Most software is{" "}
             <span className="text-white/40">forgettable on purpose.</span> The
             interesting work happens when a team decides not to play it safe.{" "}
-            <span className="text-amber-300">We're for that team.</span>
+            <span className="text-amber-300">We&apos;re for that team.</span>
           </h2>
         </section>
 
@@ -168,7 +168,7 @@ export default function CinemaDemo() {
                 Have something coming up?
               </h3>
               <p className="text-white/70 mb-8 max-w-lg mx-auto">
-                We take on three engagements a quarter. Tell us what you're
+                We take on three engagements a quarter. Tell us what you&apos;re
                 building and when it ships.
               </p>
               <button className="px-6 py-3 rounded-full bg-white text-black font-semibold hover:bg-white/90 transition">

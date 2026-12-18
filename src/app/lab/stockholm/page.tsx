@@ -106,7 +106,7 @@ export default function StockholmDemo() {
 
         <div className="col-span-12 md:col-span-6 md:col-start-7">
           <p className="text-[11px] uppercase tracking-[0.3em] text-[#c08350] mb-2">
-            ⸺ This year's edition
+            ⸺ This year&apos;s edition
           </p>
           <h2 className="font-serif italic text-5xl md:text-6xl leading-[1.05] tracking-[-0.02em]">
             The Reading Chair.
@@ -117,8 +117,8 @@ export default function StockholmDemo() {
             in raw linseed, with a wool seat woven by Klippan in dust green.
           </p>
           <p className="font-serif italic text-base mt-4 opacity-80 max-w-md">
-            "I wanted a chair to read in for thirty years. The first prototype
-            was wrong. The fourth was correct."
+            &quot;I wanted a chair to read in for thirty years. The first prototype
+            was wrong. The fourth was correct.&quot;
           </p>
           <p className="text-[11px] uppercase tracking-[0.3em] mt-2 opacity-70">
             — M. Linde, in the catalogue note
@@ -135,7 +135,7 @@ export default function StockholmDemo() {
               <p className="text-[10px] uppercase tracking-[0.25em] opacity-70 mb-1">
                 Upholstery
               </p>
-              <p>Klippan wool, "Mossa" (dust green)</p>
+              <p>Klippan wool, &quot;Mossa&quot; (dust green)</p>
             </div>
             <div>
               <p className="text-[10px] uppercase tracking-[0.25em] opacity-70 mb-1">
@@ -238,12 +238,12 @@ export default function StockholmDemo() {
           <p>
             Designers we admire are invited to make a single piece. The
             economics are difficult, the process is slow, the chair you
-            receive is the chair we'd have wanted in our own kitchen. That is
+            receive is the chair we&apos;d have wanted in our own kitchen. That is
             the whole brief.
           </p>
           <p className="font-serif italic">
             Pieces are made by hand in Småland by the same family of joiners
-            since 2019. Every piece carries the maker's mark and the year. If
+            since 2019. Every piece carries the maker&apos;s mark and the year. If
             something breaks we will mend it, by post, for the rest of its
             life.
           </p>

@@ -1,6 +1,7 @@
 "use client";
 
 import { useState, useEffect } from "react";
+import Link from "next/link";
 import { motion, AnimatePresence } from "framer-motion";
 
 const links = [
@@ -34,13 +35,13 @@ export default function Navbar() {
         }`}
       >
         <div className="max-w-7xl mx-auto px-6 lg:px-8 py-4 flex items-center justify-between">
-          <a
+          <Link
             href="/"
             className="flex items-center gap-2 text-sm font-medium hover:text-accent transition-colors"
           >
             <span className="w-5 h-5 rounded-[5px] bg-gradient-to-br from-[#6bd1ff] to-[#3b82f6]" />
             <span>Charlie Tonneslan</span>
-          </a>
+          </Link>
 
           <div className="hidden md:flex items-center gap-7 text-sm">
             {links.map((link) => (

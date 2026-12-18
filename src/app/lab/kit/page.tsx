@@ -132,7 +132,7 @@ export default function KitDemo() {
                   </svg>
                 )}
               </button>
-              <span className="text-sm">I've read the terms</span>
+              <span className="text-sm">I&apos;ve read the terms</span>
             </label>
 
             <div>
@@ -262,7 +262,7 @@ export default function KitDemo() {
                   Sync failed
                 </p>
                 <p className="text-xs text-rose-200/70 mt-0.5">
-                  Couldn't reach the upstream. We'll retry in 5 minutes.
+                  Couldn&apos;t reach the upstream. We&apos;ll retry in 5 minutes.
                 </p>
               </div>
             </div>

@@ -62,7 +62,7 @@ export default function LagosDemo() {
           className="font-black text-xl tracking-tighter flex items-center gap-2"
         >
           <span className="w-3 h-3 rounded-full bg-[#ed4e8d]" />
-          AYÒ <span className="font-serif italic font-normal">'26</span>
+          AYÒ <span className="font-serif italic font-normal">&apos;26</span>
         </Link>
         <div className="hidden md:flex items-center gap-6">
           {["Programme", "Artists", "Tickets", "About", "Contact"].map((l) => (
@@ -306,7 +306,7 @@ export default function LagosDemo() {
               if you can.
             </h2>
             <p className="font-serif italic text-lg md:text-xl mt-6 max-w-md leading-relaxed">
-              Day passes start at ₦ 8 000 because we believe that's the cost
+              Day passes start at ₦ 8 000 because we believe that&apos;s the cost
               of a meal at a good place. The festival is partly funded by
               the patron tier. If you can pay more, please do.
             </p>
@@ -337,7 +337,7 @@ export default function LagosDemo() {
       <footer className="px-6 md:px-10 py-12 grid grid-cols-12 gap-6 text-sm bg-[#1a1410] text-[#e7efda]">
         <div className="col-span-12 md:col-span-4">
           <p className="text-3xl font-black tracking-tighter mb-2">
-            AYÒ <span className="font-serif italic font-normal text-[#ed4e8d]">'26</span>
+            AYÒ <span className="font-serif italic font-normal text-[#ed4e8d]">&apos;26</span>
           </p>
           <p className="opacity-70 max-w-xs">
             A festival of music, design, & joy. Third edition. Curated by

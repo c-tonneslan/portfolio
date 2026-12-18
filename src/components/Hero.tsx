@@ -24,14 +24,14 @@ export default function Hero() {
       <div className="relative max-w-6xl mx-auto">
         {/* Pill announcement */}
         <motion.a
-          href="/lab"
+          href="#work"
           initial={{ opacity: 0, y: -8 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.5 }}
           className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/5 border border-white/10 backdrop-blur text-xs text-muted hover:bg-white/8 transition mb-10"
         >
           <span className="text-accent font-medium">New</span>
-          29 UI experiments now live in the lab
+          transit-agent: a tool-calling RAG assistant for SEPTA riders
           <span className="text-muted">→</span>
         </motion.a>
 
@@ -42,10 +42,10 @@ export default function Hero() {
           transition={{ duration: 0.7 }}
           className="text-5xl md:text-7xl lg:text-8xl font-semibold tracking-[-0.035em] leading-[1.02] max-w-5xl"
         >
-          Software for cities,
+          LLM apps and data tools
           <br />
           <span className="bg-gradient-to-r from-[#b6e6ff] via-[#6bd1ff] to-[#7da9ff] bg-clip-text text-transparent">
-            transit, and developer tools.
+            for cities and transit.
           </span>
         </motion.h1>
 
@@ -56,9 +56,10 @@ export default function Hero() {
           transition={{ duration: 0.6, delay: 0.25 }}
           className="mt-8 text-lg md:text-xl text-muted max-w-2xl leading-relaxed"
         >
-          I&apos;m Charlie, a software engineer in Philadelphia. I build civic
-          and urban tools: housing maps, transit data, and the open-data
-          infrastructure cities run on.
+          I&apos;m Charlie, a software engineer in Philadelphia. I build LLM
+          applications (RAG, tool-calling agents, and the evals that keep them
+          honest) and the civic data tools underneath them: live transit,
+          housing maps, and city council records.
         </motion.p>
 
         {/* CTAs */}

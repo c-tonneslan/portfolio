@@ -179,8 +179,8 @@ export default function RepertoryDemo() {
               The Apricot Year — a note from the booker
             </p>
             <h2 className="font-serif italic text-4xl md:text-5xl leading-[1.05] tracking-tight mb-6">
-              "An object lesson in patience. We held a print for a year so you
-              could see it in this room."
+              &quot;An object lesson in patience. We held a print for a year so you
+              could see it in this room.&quot;
             </h2>
             <p className="text-base leading-[1.75] mb-6 max-w-xl">
               {featured.blurb}

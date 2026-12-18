@@ -1,3 +1,5 @@
+import Link from "next/link";
+
 export default function Footer() {
   return (
     <footer className="border-t border-white/6 px-6 lg:px-8 py-14">
@@ -8,8 +10,8 @@ export default function Footer() {
             Charlie Tonneslan
           </div>
           <p className="text-xs text-muted leading-relaxed max-w-xs">
-            Software engineer in Philadelphia, working on civic, urban, and
-            developer tooling.
+            Software engineer in Philadelphia building LLM applications and
+            civic data tools.
           </p>
         </div>
         <div>
@@ -17,9 +19,9 @@ export default function Footer() {
             Site
           </p>
           <ul className="space-y-2 text-foreground/85">
-            <li><a href="/#about" className="hover:text-accent transition-colors">About</a></li>
-            <li><a href="/#work" className="hover:text-accent transition-colors">Work</a></li>
-            <li><a href="/#contact" className="hover:text-accent transition-colors">Contact</a></li>
+            <li><Link href="/#about" className="hover:text-accent transition-colors">About</Link></li>
+            <li><Link href="/#work" className="hover:text-accent transition-colors">Work</Link></li>
+            <li><Link href="/#contact" className="hover:text-accent transition-colors">Contact</Link></li>
           </ul>
         </div>
         <div>
@@ -27,9 +29,9 @@ export default function Footer() {
             Elsewhere
           </p>
           <ul className="space-y-2 text-foreground/85">
-            <li><a href="/writing" className="hover:text-accent transition-colors">Writing</a></li>
-            <li><a href="/notes" className="hover:text-accent transition-colors">Notes</a></li>
-            <li><a href="/lab" className="hover:text-accent transition-colors">Lab</a></li>
+            <li><Link href="/writing" className="hover:text-accent transition-colors">Writing</Link></li>
+            <li><Link href="/notes" className="hover:text-accent transition-colors">Notes</Link></li>
+            <li><Link href="/lab" className="hover:text-accent transition-colors">Lab</Link></li>
           </ul>
         </div>
         <div>
@@ -67,7 +69,7 @@ export default function Footer() {
 
       <div className="max-w-6xl mx-auto mt-12 pt-6 border-t border-white/6 flex flex-wrap items-center justify-between gap-3 text-xs text-muted">
         <p>© {new Date().getFullYear()} Charlie Tonneslan</p>
-        <p>charlietonneslan.dev</p>
+        <p>Philadelphia, PA</p>
       </div>
     </footer>
   );

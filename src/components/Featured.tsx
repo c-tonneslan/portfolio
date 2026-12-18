@@ -16,6 +16,48 @@ type Project = {
 
 const projects: Project[] = [
   {
+    title: "transit-agent",
+    kind: "AI agent · RAG + tool calling",
+    year: "2026",
+    description:
+      "A SEPTA Regional Rail assistant. Ask \u201cwhen's the next train from Market East to Glenside, and what zone is it?\u201d and Claude decides on its own whether to search a cited knowledge base built from SEPTA's GTFS feed, call four live SEPTA APIs, or both, then streams one short answer with the tool calls and sources inline. Hybrid BM25 + dense retrieval (an int8 Model2Vec model, no vector DB), native Claude citations, a deterministic station resolver, zod-validated tool inputs, and stale-on-error caching so a SEPTA outage degrades instead of failing. A 25-question eval scoring tool selection, retrieval, and answers runs in CI.",
+    metrics: ["6 tools, 4 live", "Hybrid RAG + citations", "Eval in CI"],
+    tech: ["TypeScript", "Next.js", "Claude API", "Model2Vec", "zod", "Vitest"],
+    github: "https://github.com/c-tonneslan/transit-agent",
+    featured: true,
+  },
+  {
+    title: "agent-eval",
+    kind: "LLM evals · Agents",
+    year: "2026",
+    description:
+      "An evaluation framework for tool-using agents, built from scratch on the Anthropic SDK with no agent framework. A plain ReAct loop runs 28 tasks across web, code, multistep, and reasoning categories. Every trajectory is logged, an LLM judge scores the answers, failures are sorted into a failure-mode taxonomy, and pass rates are reported with Wilson confidence intervals because n is small.",
+    metrics: ["28 tasks", "LLM-as-judge", "Failure taxonomy"],
+    tech: ["TypeScript", "Anthropic SDK", "ReAct"],
+    github: "https://github.com/c-tonneslan/agent-eval",
+  },
+  {
+    title: "civic-rag",
+    kind: "RAG · Legistar",
+    year: "2026",
+    description:
+      "Ask plain-English questions about city council legislation, get cited answers. Hybrid retrieval (BM25 + dense embeddings, fused with RRF) over Legistar matters and events, indexed in a single SQLite file via sqlite-vec and FTS5 with no vector DB to run. Local sentence-transformers by default, Voyage AI behind a flag. Claude generates the answer and the CLI parses the citation markers back out and prints the source URLs alongside.",
+    metrics: ["Hybrid retrieval", "Single SQLite file", "Cited answers"],
+    tech: ["Python", "Anthropic Claude", "sqlite-vec", "sentence-transformers"],
+    github: "https://github.com/c-tonneslan/civic-rag",
+  },
+  {
+    title: "asknfl",
+    kind: "Text-to-SQL · In-browser",
+    year: "2026",
+    description:
+      "Ask a question about the 2020\u20132025 NFL seasons in plain English. An LLM writes DuckDB SQL against a trimmed nflfastR schema, and DuckDB-WASM runs it in your browser over ~295,000 plays shipped as a single parquet file, so there's no database server at all. Results render as SVG charts, alongside curated dashboards and a fantasy draft board.",
+    metrics: ["~295k plays", "SQL runs in the browser", "No DB server"],
+    tech: ["TypeScript", "Next.js", "DuckDB-WASM", "Llama 3.3 (Groq)"],
+    github: "https://github.com/c-tonneslan/asknfl",
+    live: "https://asknfl.vercel.app",
+  },
+  {
     title: "civic-philly",
     kind: "Civic data · Philadelphia",
     year: "2026",
@@ -25,7 +67,6 @@ const projects: Project[] = [
     tech: ["TypeScript", "Next.js 16", "MapLibre GL", "PostGIS", "Census ACS"],
     github: "https://github.com/c-tonneslan/civic-philly",
     live: "https://civic-philly.vercel.app",
-    featured: true,
   },
   {
     title: "septa-live",
@@ -50,26 +91,6 @@ const projects: Project[] = [
     live: "https://groundwork-tan.vercel.app",
   },
   {
-    title: "civic-rag",
-    kind: "RAG · Legistar",
-    year: "2026",
-    description:
-      "Ask plain-English questions about city council legislation, get cited answers. Hybrid retrieval (BM25 + dense embeddings, fused with RRF) over Legistar matters and events, indexed in a single SQLite file via sqlite-vec and FTS5 with no vector DB to run. Local sentence-transformers by default, Voyage AI behind a flag. Claude generates the answer and the CLI parses the citation markers back out and prints the source URLs alongside.",
-    metrics: ["Hybrid retrieval", "Single SQLite file", "Cited answers"],
-    tech: ["Python", "Anthropic Claude", "sqlite-vec", "sentence-transformers"],
-    github: "https://github.com/c-tonneslan/civic-rag",
-  },
-  {
-    title: "convene",
-    kind: "Python · Municipal data",
-    year: "2026",
-    description:
-      "Two-platform municipal-data tool: hits Legistar's REST API and HTML-scrapes Granicus's ViewPublisher pages, with 24 US cities preconfigured. Streams events, agenda items, votes, legislation, sponsors, and action history as OCD-shaped JSON, ndjson for jq, or into a 9-table SQLite database.",
-    metrics: ["24 cities", "Legistar + Granicus", "OCD-shaped JSON"],
-    tech: ["Python 3.11+", "Pydantic 2", "httpx", "SQLite"],
-    github: "https://github.com/c-tonneslan/convene",
-  },
-  {
     title: "soda",
     kind: "Go · Open-data CLI",
     year: "2026",
@@ -78,16 +99,6 @@ const projects: Project[] = [
     metrics: ["49 portals", "9 commands", "JSON / CSV / SQLite"],
     tech: ["Go 1.25+", "cobra", "modernc.org/sqlite"],
     github: "https://github.com/c-tonneslan/soda",
-  },
-  {
-    title: "datamade-challenge",
-    kind: "Civic · DataMade work sample",
-    year: "2026",
-    description:
-      "Django + React-Leaflet choropleth of Chicago restaurant-permit issuance by community area and year, a completion of DataMade's public code challenge. A single aggregate GROUP BY in the view feeds the serializer, AbortController-cancelled fetches keep year changes from racing, the color legend is keyed to each year's max, hover popups show raw counts, and a top-5 sidebar gives the page a takeaway beyond the map.",
-    metrics: ["77 community areas", "Single aggregate query", "PostGIS + Docker"],
-    tech: ["Django", "DRF", "react-leaflet", "PostGIS", "Docker"],
-    github: "https://github.com/c-tonneslan/code-challenge-v2",
   },
   {
     title: "bandstand",
@@ -148,14 +159,15 @@ export default function Featured() {
               Work
             </p>
             <h2 className="text-4xl md:text-6xl font-semibold tracking-[-0.025em] leading-[1]">
-              Civic
+              Selected
               <br />
-              <span className="text-muted">tools.</span>
+              <span className="text-muted">work.</span>
             </h2>
           </div>
           <p className="md:col-span-5 self-end text-base md:text-lg text-muted leading-relaxed">
-            Maps, data pipelines, and APIs for cities, transit, and public
-            records. Click anything for code; live demos are marked.
+            LLM agents, RAG, and evals, plus the maps, pipelines, and APIs for
+            cities and public records they sit on. Every card links to code;
+            live demos are marked.
           </p>
         </motion.div>
 

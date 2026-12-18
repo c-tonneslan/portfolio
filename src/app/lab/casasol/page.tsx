@@ -153,9 +153,9 @@ export default function CasaSolDemo() {
             transition={{ duration: 1.2 }}
             className="font-serif italic text-3xl md:text-5xl leading-[1.35] tracking-[-0.01em]"
           >
-            "Para que la luz tenga un lugar donde caer,
+            &quot;Para que la luz tenga un lugar donde caer,
             <br />
-            primero hay que pintar la pared."
+            primero hay que pintar la pared.&quot;
           </motion.p>
           <p className="mt-8 text-[11px] uppercase tracking-[0.3em] opacity-70">
             For light to have a place to fall, first you paint the wall.

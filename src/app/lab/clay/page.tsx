@@ -29,7 +29,7 @@ export default function ClayDemo() {
               Tofu — your money, gently
             </h1>
             <p className="text-sm text-rose-700/80 mt-1">
-              Good morning, Eyrún. Here's your week.
+              Good morning, Eyrún. Here&apos;s your week.
             </p>
           </div>
           <div

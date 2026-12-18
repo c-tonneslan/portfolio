@@ -84,8 +84,8 @@ export default function BuenosDemo() {
             className="mt-12 md:mt-16 max-w-2xl"
           >
             <p className="font-serif italic text-2xl md:text-3xl leading-[1.45] tracking-[-0.005em]">
-              "Una ciudad no se mide en cuadras sino en los amigos que aún no
-              te han contado lo que les pasó esa noche."
+              &quot;Una ciudad no se mide en cuadras sino en los amigos que aún no
+              te han contado lo que les pasó esa noche.&quot;
             </p>
             <p className="mt-4 text-[11px] uppercase tracking-[0.22em] opacity-70">
               — Renata Bisi, en Sobre el insomnio, pág. 8
@@ -99,7 +99,7 @@ export default function BuenosDemo() {
         <div className="grid grid-cols-12 gap-6">
           <div className="col-span-12 md:col-span-3 text-[11px] uppercase tracking-[0.25em] opacity-70">
             <p>Carta del editor</p>
-            <p className="mt-1">Editor's letter</p>
+            <p className="mt-1">Editor&apos;s letter</p>
             <p className="mt-4">Octavio Lemos</p>
             <p className="opacity-60">director</p>
           </div>
@@ -328,7 +328,7 @@ export default function BuenosDemo() {
           <p className="uppercase tracking-[0.25em] text-[10px] mb-3">
             Domicilio
           </p>
-          <p>Defensa 856, 3º "B"</p>
+          <p>Defensa 856, 3º &quot;B&quot;</p>
           <p>1065 — San Telmo</p>
           <p>Buenos Aires, Argentina</p>
           <p className="mt-2 opacity-70">correo@bandoneon.rev</p>

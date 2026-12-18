@@ -138,7 +138,7 @@ export default function LetterDemo() {
               software could be made the way the better Scandinavian
               furniture-makers worked at mid-century: one room, one master,
               one apprentice or two, and a long enough horizon to refuse work
-              that didn't fit. We have failed to live up to this theory more
+              that didn&apos;t fit. We have failed to live up to this theory more
               often than we have honored it. But the theory still holds, and
               the years we honored it best{" "}
               <sup className="text-[#a23427] font-mono text-xs">1</sup> are the
@@ -236,13 +236,13 @@ export default function LetterDemo() {
           <footer className="mt-16 pt-8 border-t border-dotted border-[#0d1e3a]/40 text-sm leading-[1.8] text-[#0d1e3a]/80 space-y-3">
             <p>
               <sup className="text-[#a23427] font-mono mr-1">1</sup>
-              By "honored" I mean the years we said no to the right things. I
+              By &quot;honored&quot; I mean the years we said no to the right things. I
               cannot prove this in financials and I will not try.
             </p>
             <p>
               <sup className="text-[#a23427] font-mono mr-1">2</sup>
               The reference is to Hans Wegner, who is said to have answered
-              "the chair" when asked, at eighty, what his life's work had been.
+              &quot;the chair&quot; when asked, at eighty, what his life&apos;s work had been.
               I think about this every time I run a planning meeting.
             </p>
           </footer>

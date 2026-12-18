@@ -255,10 +255,10 @@ export default function BeirutDemo() {
               ⸺ Excerpt · 02 · Line
             </p>
             <p className="font-serif italic text-2xl md:text-3xl leading-[1.55]">
-              "I learned the word for stone twice — once in the village, once
+              &quot;I learned the word for stone twice — once in the village, once
               again in Beirut, where the same stone meant a different thing
               because the streets were narrower and louder and the old men sat
-              closer to it."
+              closer to it.&quot;
             </p>
             <p className="text-sm mt-6 uppercase tracking-[0.25em] opacity-80">
               — Mahmoud Darwish, trans. J. Sayah
@@ -272,9 +272,9 @@ export default function BeirutDemo() {
               className="text-3xl md:text-4xl leading-[1.8]"
               style={{ fontFamily: "serif" }}
             >
-              "تعلمتُ كلمة الحجر مرتين — مرة في القرية، ومرةً في بيروت، حيث
+              &quot;تعلمتُ كلمة الحجر مرتين — مرة في القرية، ومرةً في بيروت، حيث
               الحجر نفسه كان شيئاً آخر، لأن الشارع كان أضيق وأعلى، والشيوخ
-              يجلسون قريباً منه."
+              يجلسون قريباً منه.&quot;
             </p>
             <p
               className="text-sm mt-6 uppercase tracking-[0.25em] opacity-80 text-left"
