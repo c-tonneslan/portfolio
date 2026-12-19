@@ -20,11 +20,21 @@ const projects: Project[] = [
     kind: "AI agent · RAG + tool calling",
     year: "2026",
     description:
-      "A SEPTA Regional Rail assistant. Ask \u201cwhen's the next train from Market East to Glenside, and what zone is it?\u201d and Claude decides on its own whether to search a cited knowledge base built from SEPTA's GTFS feed, call four live SEPTA APIs, or both, then streams one short answer with the tool calls and sources inline. Hybrid BM25 + dense retrieval (an int8 Model2Vec model, no vector DB), native Claude citations, a deterministic station resolver, zod-validated tool inputs, and stale-on-error caching so a SEPTA outage degrades instead of failing. A 25-question eval scoring tool selection, retrieval, and answers runs in CI.",
-    metrics: ["6 tools, 4 live", "Hybrid RAG + citations", "Eval in CI"],
-    tech: ["TypeScript", "Next.js", "Claude API", "Model2Vec", "zod", "Vitest"],
+      "A SEPTA Regional Rail assistant. Ask \u201cwhen's the next train from Market East to Glenside, and what zone is it?\u201d and the model decides on its own whether to search a cited knowledge base built from SEPTA's GTFS feed, call four live SEPTA APIs, or both, then streams one short answer with the tool calls and sources inline. Hybrid BM25 + dense retrieval (an int8 Model2Vec model, no vector DB), native Claude citations, a deterministic station resolver, zod-validated tool inputs, and stale-on-error caching so a SEPTA outage degrades instead of failing. Runs on Claude by default, or free on a local model through Ollama: on the 25-question eval scoring tool selection, retrieval, and answers, qwen3:8b got 88% of answers right and 92% of tool calls. An offline baseline of the eval runs in CI.",
+    metrics: ["6 tools, 4 live", "88% answers on local qwen3:8b", "Hybrid RAG + citations"],
+    tech: ["TypeScript", "Next.js", "Claude API", "Ollama", "Model2Vec", "zod", "Vitest"],
     github: "https://github.com/c-tonneslan/transit-agent",
     featured: true,
+  },
+  {
+    title: "hookshot",
+    kind: "Go \u00b7 Webhook delivery",
+    year: "2026",
+    description:
+      "A webhook delivery service in Go, backed only by Postgres. A FOR UPDATE SKIP LOCKED queue with leases, jittered exponential backoff with dead-lettering and replay, a strict per-endpoint concurrency limit, a circuit breaker, HMAC-signed requests, and LISTEN/NOTIFY wakeups that cut idle database load about 100x. A chaos test SIGKILLs worker processes mid-delivery against a receiver that fails 30% of requests: in three runs, all 2,000 events were processed exactly once with none lost. In a laptop load test one endpoint keeps up at 1,000 events/s and tops out around 1.3k\u20131.5k deliveries/s; the README walks through the three bottlenecks the load test found.",
+    metrics: ["2,000/2,000 exactly once under SIGKILL", "1,000 events/s sustained", "~100x lower idle DB load"],
+    tech: ["Go", "Postgres", "Prometheus", "Grafana", "k6", "Docker"],
+    github: "https://github.com/c-tonneslan/hookshot",
   },
   {
     title: "agent-eval",
@@ -45,6 +55,27 @@ const projects: Project[] = [
     metrics: ["Hybrid retrieval", "Single SQLite file", "Cited answers"],
     tech: ["Python", "Anthropic Claude", "sqlite-vec", "sentence-transformers"],
     github: "https://github.com/c-tonneslan/civic-rag",
+  },
+  {
+    title: "merge-odds",
+    kind: "Chrome extension · v0.3.0",
+    year: "2026",
+    description:
+      "A Manifest V3 Chrome extension that adds a panel to every GitHub repo page: how often pull requests from outside the team actually get merged, how long they wait, whether the project is still alive, and whether the maintainers have an AI-contribution policy. It lists newcomer issues nobody seems to have claimed, and on issue pages it warns when an open PR already references the issue. Built on a finding from pr-pulse: across 4,750 PRs in 24 repos, first-time strangers were merged 2% of the time against 87% for org members. Everything comes from GitHub's REST API, with no server and no tracking.",
+    metrics: ["v0.3.0", "Outside vs insider merge rate", "No server, no tracking"],
+    tech: ["TypeScript", "Chrome MV3", "esbuild", "Vitest", "Chrome for Testing"],
+    github: "https://github.com/c-tonneslan/merge-odds",
+  },
+  {
+    title: "philly-311",
+    kind: "SQL analysis · Philadelphia",
+    year: "2026",
+    description:
+      "How fast does Philadelphia close 311 requests, and does it depend on where you live? A SQL-first analysis of 1.6 million 311 records (2023–2025) in DuckDB, using window functions and spatial joins against council districts and census tracts, published as a static dashboard. Across 688,401 service requests the median closes in 17 days, but abandoned vehicles take 250. Holding request type constant, the lowest-income fifth of tracts beat the citywide typical time 47.2% of the time against 52.2% for the highest. Headline numbers were re-derived with independent queries against the City's CARTO API and matched exactly.",
+    metrics: ["1.6M records", "688k service requests", "Verified against source API"],
+    tech: ["SQL", "DuckDB", "Python", "Observable Framework", "GitHub Pages"],
+    github: "https://github.com/c-tonneslan/philly-311",
+    live: "https://c-tonneslan.github.io/philly-311/",
   },
   {
     title: "asknfl",
@@ -73,8 +104,8 @@ const projects: Project[] = [
     kind: "Transit · Realtime",
     year: "2026",
     description:
-      "Live map of every SEPTA mode that publishes realtime data: Regional Rail, BSL, MFL, NHSL, five subway-surface trolleys, Girard, and the suburban trolleys. Hits five SEPTA endpoints through Next.js routes that proxy through Vercel's edge cache. Trains and trolleys reused across polls so they slide instead of flicker.",
-    metrics: ["25 lines", "~140 stations", "15s poll, edge-cached"],
+      "Live map of every SEPTA Regional Rail train, trolley, NHSL car, and bus that SEPTA publishes realtime positions for, drawn on real GTFS track and street geometry across 7,700 stops. Six SEPTA endpoints are fronted by Next.js routes behind Vercel's edge cache, and vehicles glide between 15-second polls instead of jumping. A GitHub Action snapshots TrainView every 15 minutes to feed a per-line on-time reliability dashboard at /stats.",
+    metrics: ["7,700 stops", "Rail, trolley, and bus", "15s poll, edge-cached"],
     tech: ["TypeScript", "Next.js 16", "Leaflet", "SEPTA APIs"],
     github: "https://github.com/c-tonneslan/septa-live",
     live: "https://septa-live.vercel.app",
@@ -84,8 +115,8 @@ const projects: Project[] = [
     kind: "Housing · Six cities",
     year: "2026",
     description:
-      "Interactive map of 6,500+ affordable-housing projects across NYC, SF, LA, DC, Chicago, and Philly, unified into one Postgres + PostGIS schema. Census-tract rent-burden choropleth, supply-demand gap analysis (PostGIS spatial join), and a stakeholders panel that surfaces the elected representative for any clicked development.",
-    metrics: ["6 cities", "6,500+ projects", "PostGIS spatial joins"],
+      "Interactive map of ~6,500 affordable-housing projects across NYC, SF, LA, DC, Chicago, and Philly, unified into one Postgres + PostGIS schema. Census-tract rent-burden choropleth, supply-demand gap analysis (PostGIS spatial join), and a stakeholders panel that surfaces the elected representative for any clicked development.",
+    metrics: ["6 cities", "~6,500 projects", "PostGIS spatial joins"],
     tech: ["TypeScript", "Next.js", "Postgres", "PostGIS", "Leaflet"],
     github: "https://github.com/c-tonneslan/groundwork",
     live: "https://groundwork-tan.vercel.app",
