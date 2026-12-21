@@ -2,6 +2,9 @@ import type { MetadataRoute } from "next";
 import { notes } from "@/data/notes";
 import { getAllArticles } from "@/lib/writing";
 
+// Built once at build time; no function runs per request.
+export const dynamic = "force-static";
+
 const BASE = "https://c-tonneslan-portfolio.vercel.app";
 
 export default function sitemap(): MetadataRoute.Sitemap {

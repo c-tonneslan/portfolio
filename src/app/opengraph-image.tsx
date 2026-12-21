@@ -1,5 +1,8 @@
 import { ImageResponse } from "next/og";
 
+// Built once at build time; no function runs per request.
+export const dynamic = "force-static";
+
 export const alt = "Charlie Tonneslan, software engineer: LLM apps and data tools for cities and transit";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
